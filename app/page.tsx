@@ -29,7 +29,7 @@ async function HomeContent() {
                     action={async () => {
                         "use server";
                         await signIn("github", {
-                            redirectTo: "https://dev-profile-kb4u4q3sc-vorkers.vercel.app/dashboard",
+                            redirectTo: "/dashboard",
                         });
                     }}
                 >

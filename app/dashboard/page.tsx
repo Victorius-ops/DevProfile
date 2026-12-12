@@ -8,7 +8,7 @@ async function DashboardContent() {
     const session = await auth();
 
     if (!session?.user) {
-        redirect("https://dev-profile-kb4u4q3sc-vorkers.vercel.app");
+        redirect("/");
     }
 
     return (

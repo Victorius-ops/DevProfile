@@ -10,7 +10,7 @@ async function AdminContent() {
     const session = await auth();
 
     if (!session) {
-        redirect("https://dev-profile-kb4u4q3sc-vorkers.vercel.app/dashboard");
+        redirect("/dashboard");
     }
 
     if (session.user.role !== "ADMIN") {
