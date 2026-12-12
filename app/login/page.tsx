@@ -9,7 +9,7 @@ export default function LoginPage() {
                 action={async () => {
                     "use server";
                     await signIn("github", {
-                        redirectTo: "/dashboard",
+                        redirectTo: "https://dev-profile-kb4u4q3sc-vorkers.vercel.app/dashboard",
                     });
                 }}
             >
